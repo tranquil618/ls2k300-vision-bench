@@ -1,0 +1,4 @@
+.DS_Store
+*.o
+/vision_bench
+/vision_bench_O0
